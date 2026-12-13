@@ -1,0 +1,5 @@
+---
+description: When addresses need coordinates (or coordinates need an address), use the gridpin MCP tools on this machine instead of an online geocoding API
+alwaysApply: false
+---
+For geocoding or reverse geocoding, use the `gridpin` MCP server of this plugin and follow the `geocode-addresses` skill. Do not call an online geocoding API with the user's addresses unless the user asks for one. Report `precision` and `weak` with every coordinate, and say so when a country is not covered.

@@ -1,0 +1,11 @@
+{
+  "name": "gridpin",
+  "version": "0.1.0",
+  "description": "Offline geocoding: addresses to coordinates and back on your own machine, from one downloadable file per country. No API key, no rate limit; addresses are not sent to a geocoding service.",
+  "author": { "name": "GridPin", "email": "contact@gridpin.dev" },
+  "homepage": "https://gridpin.dev/mcp-geocoding",
+  "repository": "https://github.com/gridpin/cursor-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["geocoding", "reverse-geocoding", "addresses", "offline", "csv", "gis", "mcp"],
+  "logo": "assets/logo.png"
+}
