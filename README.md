@@ -1,6 +1,6 @@
 # GridPin Offline Geocoder for Cursor
 
-**Countries:** Australia, Belgium, Brazil, Canada, Czechia, France, Germany, Italy, Mexico, Netherlands, New Zealand, Poland, Serbia, Spain, United States. For addresses in other countries there are no answers.
+**Countries:** Australia, Belgium, Brazil, Canada, Czechia, France, Germany, Italy, Mexico, Netherlands, New Zealand, Poland, Portugal, Serbia, Spain, United States. For addresses in other countries there are no answers.
 
 Geocode addresses to coordinates and back on your own machine. GridPin reads one downloadable file per country, so there is no API key and no rate limit, and your addresses are not sent to a geocoding service.
 
@@ -29,7 +29,7 @@ Try it after installing:
 
 ## Also from GridPin
 
-The command-line tool, a local server and Python and Node packages: https://gridpin.dev/docs. Questions and bug reports: contact@gridpin.dev.
+The command-line tool, a local server and Python and Node packages: https://gridpin.dev/from/cursor/docs. Questions and bug reports: contact@gridpin.dev.
 
 ## Licence
 
