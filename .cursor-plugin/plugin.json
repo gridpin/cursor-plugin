@@ -1,6 +1,6 @@
 {
   "name": "gridpin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Offline geocoding: addresses to coordinates and back on your own machine, from one downloadable file per country. No API key, no rate limit; addresses are not sent to a geocoding service.",
   "author": { "name": "GridPin", "email": "contact@gridpin.dev" },
   "homepage": "https://gridpin.dev/mcp-geocoding",
